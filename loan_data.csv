@@ -1,0 +1,11 @@
+Income,LoanAmount,CreditScore,EmploymentStatus,DebtToIncomeRatio,Defaulted
+55000,20000,700,Employed,0.32,0
+48000,18000,680,Self-Employed,0.45,1
+NaN,22000,650,Unemployed,0.50,1
+72000,25000,NaN,Employed,0.30,0
+64000,,710,Self-Employed,0.40,0
+58000,20000,690,Employed,NaN,0
+51000,21000,660,Unemployed,0.55,1
+60000,23000,705,Employed,0.33,0
+null,24000,680,Employed,0.44,1
+67000,26000,720,Self-Employed,0.28,0

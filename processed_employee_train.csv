@@ -1,0 +1,10 @@
+Age,JobRole,Salary,Experience,Department_HR,Department_Sales,Gender_Male,Attrition
+38.0,HR Manager,0.5,0.358974358974359,True,False,False,0.0
+28.0,Sales Executive,0.21052631578947373,0.07692307692307693,False,True,True,0.0
+26.0,Sales Representative,0.0,0.0,False,True,False,0.0
+45.0,Software Engineer,0.8421052631578948,0.6153846153846153,False,False,True,1.0
+42.0,HR Manager,0.4802631578947369,0.7692307692307692,True,False,False,
+32.0,Sales Executive,0.1578947368421053,0.07692307692307693,False,True,True,1.0
+29.0,Data Scientist,0.4802631578947369,0.15384615384615385,False,False,False,0.0
+50.0,Software Engineer,1.0,1.0,False,False,True,1.0
+,,,,,,,0.0

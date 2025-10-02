@@ -1,0 +1,11 @@
+Age,Gender,Department,JobRole,Salary,Experience,Attrition
+28,Male,Sales,Sales Executive,4800,3,No
+34,Female,HR,HR Manager,5400,5,Yes
+45,Male,Engineering,Software Engineer,7200,10,No
+29,Female,Engineering,Data Scientist,NaN,4,Yes
+32,Male,Sales,Sales Executive,4600,3,No
+38,Female,HR,HR Manager,5900,,No
+50,Male,Engineering,Software Engineer,7800,15,No
+26,Female,Sales,Sales Representative,4000,2,Yes
+31,Male,Engineering,Data Scientist,6900,6,No
+42,Female,HR,HR Manager,,12,Yes

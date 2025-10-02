@@ -1,0 +1,11 @@
+StudyHours,Attendance,PreviousGrade,ParentalEducation,Extracurricular,FinalGrade
+3.5,Yes,70,Bachelor's,Yes,78
+5.0,No,85,High School,No,82
+2.0,Yes,55,Master's,Yes,60
+4.5,Yes,78,Bachelor's,No,80
+NaN,No,67,High School,Yes,72
+3.0,Yes,NaN,Bachelor's,Yes,68
+6.0,Yes,88,Master's,Yes,90
+1.5,No,50,High School,No,55
+NaN,Yes,73,Bachelor's,No,76
+4.0,No,60,Master's,Yes,65

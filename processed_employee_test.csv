@@ -1,0 +1,4 @@
+Age,JobRole,Salary,Experience,Department_HR,Department_Sales,Gender_Male,Attrition
+31.0,Data Scientist,0.7631578947368423,0.3076923076923077,False,False,True,
+34.0,HR Manager,0.368421052631579,0.23076923076923078,True,False,False,1.0
+,,,,,,,0.0
